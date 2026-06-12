@@ -1,0 +1,6 @@
+services:
+  - name: yw-dotenv
+    owner: honey-badger
+    language: ruby
+    nonServiceType: library
+    description: "Loads environment variables from `.env`."
